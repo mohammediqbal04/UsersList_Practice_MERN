@@ -36,9 +36,9 @@ npm run dev             # default Vite dev server
 API / Routes
 See backend/routes/userRoutes.js for precise endpoints. Common paths used by the frontend:
 
-GET /api/users/userDetails — get users (requires Authorization: Bearer <token>)
-POST /api/auth/login
-POST /api/auth/register
-PUT /api/users/:id — update user
-PATCH /api/users/:id/block — block/unblock
+- GET /api/users/userDetails — get users (requires Authorization: Bearer <token>)
+- POST /api/auth/login
+- POST /api/auth/register
+- PUT /api/users/:id — update user
+- PATCH /api/users/:id/block — block/unblock
 Adjust based on actual route file.
